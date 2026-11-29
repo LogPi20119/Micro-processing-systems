@@ -1,0 +1,46 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega32"</DEVICE>
+ <WORKING_DIR>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32def.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\Debug\Code_PartA.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Code_PartA.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Code_PartA.map</FILE>
+  <FILE>Code_PartA.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <reset><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\main.asm</FILE><LINE>10</LINE></reset>
+  <lcd_init><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>59</LINE></lcd_init>
+  <t_l1><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\main.asm</FILE><LINE>35</LINE></t_l1>
+  <lcd_puts><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>91</LINE></lcd_puts>
+  <lcd_gotoxy><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>101</LINE></lcd_gotoxy>
+  <t_l2><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\main.asm</FILE><LINE>36</LINE></t_l2>
+  <run><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\main.asm</FILE><LINE>27</LINE></run>
+  <delay_ms><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE><LINE>5</LINE></delay_ms>
+  <lcd_nibble><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>14</LINE></lcd_nibble>
+  <lcd_send><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>31</LINE></lcd_send>
+  <delay_50us><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE><LINE>17</LINE></delay_50us>
+  <lcd_cmd><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>41</LINE></lcd_cmd>
+  <lcd_cmd_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>50</LINE></lcd_cmd_end>
+  <lcd_data><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>54</LINE></lcd_data>
+  <lcd_puts_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\lcd4.inc</FILE><LINE>97</LINE></lcd_puts_end>
+  <dms_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE><LINE>8</LINE></dms_1>
+  <dms_2><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE><LINE>10</LINE></dms_2>
+  <d50_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\PartA\Code_PartA\Code_PartA\delay.inc</FILE><LINE>20</LINE></d50_1>
+ </LABELS>
+</ASSEMBLER_INFO>

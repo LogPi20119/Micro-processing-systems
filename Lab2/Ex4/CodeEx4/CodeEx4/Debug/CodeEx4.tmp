@@ -1,0 +1,74 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega32"</DEVICE>
+ <WORKING_DIR>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32def.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\Debug\CodeEx4.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>CodeEx4.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>CodeEx4.map</FILE>
+  <FILE>CodeEx4.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <t_now><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>13</LINE></t_now>
+  <t_lap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>14</LINE></t_lap>
+  <reset><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>20</LINE></reset>
+  <clear_time><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>151</LINE></clear_time>
+  <lcd_init><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>59</LINE></lcd_init>
+  <lcd_gotoxy><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>101</LINE></lcd_gotoxy>
+  <s_time><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>225</LINE></s_time>
+  <lcd_puts><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>91</LINE></lcd_puts>
+  <s_lap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>226</LINE></s_lap>
+  <show_time><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>161</LINE></show_time>
+  <show_lap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>183</LINE></show_lap>
+  <main><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>55</LINE></main>
+  <slice><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>56</LINE></slice>
+  <delay_ms><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE><LINE>5</LINE></delay_ms>
+  <sl_full><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>66</LINE></sl_full>
+  <sl_tr><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>62</LINE></sl_tr>
+  <delay_50us><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE><LINE>17</LINE></delay_50us>
+  <sl_keys><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>69</LINE></sl_keys>
+  <keys><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>83</LINE></keys>
+  <do_keys><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>93</LINE></do_keys>
+  <tick><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>113</LINE></tick>
+  <dk_lap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>100</LINE></dk_lap>
+  <dk_rst><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>104</LINE></dk_rst>
+  <lap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>138</LINE></lap>
+  <dk_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>110</LINE></dk_end>
+  <tk_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>135</LINE></tk_end>
+  <tk_min><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>134</LINE></tk_min>
+  <lp_cp><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>143</LINE></lp_cp>
+  <print_time><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>197</LINE></print_time>
+  <lcd_data><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>54</LINE></lcd_data>
+  <s_run><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>228</LINE></s_run>
+  <sh_p><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>176</LINE></sh_p>
+  <s_stop><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>229</LINE></s_stop>
+  <sl_val><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>192</LINE></sl_val>
+  <s_nolap><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>227</LINE></s_nolap>
+  <print_dec2><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>211</LINE></print_dec2>
+  <pd_t><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>213</LINE></pd_t>
+  <pd_o><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\main.asm</FILE><LINE>218</LINE></pd_o>
+  <lcd_nibble><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>14</LINE></lcd_nibble>
+  <lcd_send><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>31</LINE></lcd_send>
+  <lcd_cmd><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>41</LINE></lcd_cmd>
+  <lcd_cmd_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>50</LINE></lcd_cmd_end>
+  <lcd_puts_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\lcd4.inc</FILE><LINE>97</LINE></lcd_puts_end>
+  <dms_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE><LINE>8</LINE></dms_1>
+  <dms_2><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE><LINE>10</LINE></dms_2>
+  <d50_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex4\CodeEx4\CodeEx4\delay.inc</FILE><LINE>20</LINE></d50_1>
+ </LABELS>
+</ASSEMBLER_INFO>

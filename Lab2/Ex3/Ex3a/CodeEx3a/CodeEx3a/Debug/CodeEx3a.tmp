@@ -1,0 +1,46 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega32"</DEVICE>
+ <WORKING_DIR>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32def.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\Debug\CodeEx3a.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>CodeEx3a.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>CodeEx3a.map</FILE>
+  <FILE>CodeEx3a.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <reset><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\main.asm</FILE><LINE>13</LINE></reset>
+  <again><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\main.asm</FILE><LINE>21</LINE></again>
+  <show_tab><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\main.asm</FILE><LINE>32</LINE></show_tab>
+  <next><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\main.asm</FILE><LINE>24</LINE></next>
+  <delay_ms><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE><LINE>5</LINE></delay_ms>
+  <dms_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE><LINE>8</LINE></dms_1>
+  <dms_2><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE><LINE>10</LINE></dms_2>
+  <delay_50us><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE><LINE>17</LINE></delay_50us>
+  <d50_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\delay.inc</FILE><LINE>20</LINE></d50_1>
+  <lcd_nibble><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>14</LINE></lcd_nibble>
+  <lcd_send><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>31</LINE></lcd_send>
+  <lcd_cmd><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>41</LINE></lcd_cmd>
+  <lcd_cmd_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>50</LINE></lcd_cmd_end>
+  <lcd_data><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>54</LINE></lcd_data>
+  <lcd_init><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>59</LINE></lcd_init>
+  <lcd_puts><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>91</LINE></lcd_puts>
+  <lcd_puts_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>97</LINE></lcd_puts_end>
+  <lcd_gotoxy><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex3\Ex3a\CodeEx3a\CodeEx3a\lcd4.inc</FILE><LINE>101</LINE></lcd_gotoxy>
+ </LABELS>
+</ASSEMBLER_INFO>

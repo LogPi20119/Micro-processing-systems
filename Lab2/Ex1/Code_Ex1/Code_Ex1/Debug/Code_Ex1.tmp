@@ -1,0 +1,64 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega32"</DEVICE>
+ <WORKING_DIR>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m32def.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\Debug\Code_Ex1.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Code_Ex1.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Code_Ex1.map</FILE>
+  <FILE>Code_Ex1.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <reset><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>21</LINE></reset>
+  <lcd_init><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>59</LINE></lcd_init>
+  <t_start><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>124</LINE></t_start>
+  <lcd_puts><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>91</LINE></lcd_puts>
+  <poll><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>36</LINE></poll>
+  <do_add><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>48</LINE></do_add>
+  <do_sub><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>55</LINE></do_sub>
+  <do_and><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>62</LINE></do_and>
+  <do_or><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>71</LINE></do_or>
+  <do_eor><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>80</LINE></do_eor>
+  <show><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>91</LINE></show>
+  <lcd_cmd><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>41</LINE></lcd_cmd>
+  <lcd_print_hex><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>7</LINE></lcd_print_hex>
+  <lcd_data><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>54</LINE></lcd_data>
+  <lcd_gotoxy><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>101</LINE></lcd_gotoxy>
+  <t_sreg><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>125</LINE></t_sreg>
+  <lcd_print_flags><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>31</LINE></lcd_print_flags>
+  <delay_ms><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE><LINE>5</LINE></delay_ms>
+  <wait_rel><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\main.asm</FILE><LINE>114</LINE></wait_rel>
+  <lcd_nibble><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>14</LINE></lcd_nibble>
+  <lcd_send><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>31</LINE></lcd_send>
+  <delay_50us><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE><LINE>17</LINE></delay_50us>
+  <lcd_cmd_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>50</LINE></lcd_cmd_end>
+  <lcd_puts_end><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcd4.inc</FILE><LINE>97</LINE></lcd_puts_end>
+  <hex_digit><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>12</LINE></hex_digit>
+  <hd_num><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>17</LINE></hd_num>
+  <lcd_print_bin><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>20</LINE></lcd_print_bin>
+  <pb_bit><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>22</LINE></pb_bit>
+  <pb_out><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>26</LINE></pb_out>
+  <fl_names><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>43</LINE></fl_names>
+  <pf_bit><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>35</LINE></pf_bit>
+  <pf_out><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\lcdutil.inc</FILE><LINE>39</LINE></pf_out>
+  <dms_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE><LINE>8</LINE></dms_1>
+  <dms_2><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE><LINE>10</LINE></dms_2>
+  <d50_1><FILE>E:\Long\Micro-processing system\Labs\Lab2\Ex1\Code_Ex1\Code_Ex1\delay.inc</FILE><LINE>20</LINE></d50_1>
+ </LABELS>
+</ASSEMBLER_INFO>
